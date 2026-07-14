@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f4f6f9;
+}
+
+.app-container {
+  max-width: 600px; /* Telegram ekraniga mos o'lcham */
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 20px;
+  margin: 0;
+  color: #2481cc; /* Telegram ko'k rangi */
+}
+
+.savat-belgisi {
+  font-weight: bold;
+  background-color: #eaf4fc;
+  padding: 8px 12px;
+  border-radius: 20px;
+  color: #2481cc;
+}
+
+.mahsulotlar-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Ikki qatorli do'kon ko'rinishi */
+  gap: 15px;
+}
+
+.karta {
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.mahsulot-rasm {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.karta h3 {
+  font-size: 16px;
+  margin: 10px 0 5px 0;
+}
+
+.narx {
+  color: #e67e22;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.btn-savat {
+  background-color: #2481cc;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn-savat:active {
+  transform: scale(0.95);
+}
+
+.buyurtma-formasi {
+  background: white;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.buyurtma-formasi h2 {
+  font-size: 18px;
+  margin-top: 0;
+  color: #333;
+}
+
+.buyurtma-formasi input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.btn-yuborish {
+  background-color: #2ecc71; /* Yashil rang */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+}
